@@ -1,100 +1,98 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" style="position: fixed; inset: 0;">
-  <foreignObject x="0" y="0" width="100%" height="100%">
-    <body xmlns="http://www.w3.org/1999/xhtml" lang="en" style="margin: 0; width: 100%; height: 100%; min-height: 100vh; overflow: auto;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100vw" height="100vh" role="img" aria-labelledby="title description">
+  <title id="title">Open The Odle Chronicle</title>
+  <desc id="description">Click to open the embedded Odle Chronicle page in a new about:blank tab.</desc>
+  <rect width="1200" height="800" fill="#2b2b45" />
+  <g id="open" role="button" tabindex="0" aria-label="Click me to open The Odle Chronicle" style="cursor:pointer">
+    <rect x="350" y="315" width="500" height="170" rx="28" fill="#ff6b35" />
+    <text x="600" y="420" text-anchor="middle" dominant-baseline="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="64" font-weight="700">Click me</text>
+  </g>
+  <script><![CDATA[
+    (() => {
+      const page = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Odle Middle School Chronicle | 2026 Edition</title>
+<style>
+:root{--sunset-orange:#ff6b35;--sunset-glow:rgba(255,107,53,.2);--deep-purple:#2b2b45;--soft-bg:#f8f7fc;--card-bg:#fff;--text-main:#2d2d3a;--accent-yellow:#ffbc42;--accent-green:#2ec4b6}
+*{box-sizing:border-box}body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--soft-bg);color:var(--text-main);margin:0;line-height:1.6}
+header{background:linear-gradient(135deg,var(--deep-purple),#4a3f75,var(--sunset-orange));color:#fff;text-align:center;padding:3rem 1rem 2rem;box-shadow:0 6px 20px #0002;position:relative;overflow:hidden}
+header:after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent-yellow),var(--sunset-orange),var(--accent-green))}header h1{margin:0;font-size:clamp(2rem,5vw,3rem);letter-spacing:1px;text-shadow:0 2px 4px #0003}
+header p{margin:.5rem 0 0;font-size:1.15rem;opacity:.95}
+.owner-banner,.date-badge{display:inline-block;margin:.8rem 5px 0;padding:.3rem 1rem;border-radius:50px;font-size:.85rem}.owner-banner{background:#0004;border:1px solid #ffffff33}.date-badge{background:var(--accent-yellow);color:#333;border-radius:20px;font-weight:bold}
+.container{max-width:1100px;margin:2.5rem auto;padding:0 1.5rem}.grid{display:grid;grid-template-columns:2fr 1fr;gap:2rem}@media(max-width:768px){.grid{grid-template-columns:1fr}.container{margin:1.5rem auto;padding:0 1rem}}
+.card{background:var(--card-bg);border-radius:16px;padding:2rem;margin-bottom:2rem;box-shadow:0 8px 30px #2b2b450f;border-top:5px solid var(--sunset-orange);transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 35px #2b2b451a}.card h2{margin-top:0;color:var(--deep-purple);font-size:1.5rem}.breaking{border-top-color:#e63946;background:linear-gradient(180deg,#fffcfc,#fff)}
+.poll-options label{display:flex;align-items:center;background:#f4f3fa;padding:.85rem 1rem;margin:.6rem 0;border-radius:10px;cursor:pointer;transition:all .2s;font-weight:500;border:2px solid transparent}.poll-options label:hover{background:var(--sunset-glow);border-color:var(--sunset-orange)}.poll-options input{margin-right:12px;accent-color:var(--sunset-orange);transform:scale(1.2)}.poll-btn{margin-top:1rem;width:100%;padding:.75rem;background:linear-gradient(135deg,var(--sunset-orange),#ff8e53);color:#fff;border:0;border-radius:10px;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 4px 12px #ff6b354d}
+details.secret-archive{background:#f4f3fa;border-radius:10px;padding:1rem 1.25rem;margin-top:1rem;border:2px dashed #dcd8ec}details.secret-archive[open]{background:#fff;border-color:var(--sunset-orange);border-style:solid}summary{font-weight:bold;color:var(--deep-purple);cursor:pointer;font-size:1.05rem}summary:hover{color:var(--sunset-orange)}.quote{font-style:italic;border-left:4px solid var(--sunset-orange);background:#fff9f5;padding:1rem;border-radius:0 8px 8px 0;margin:1.2rem 0;color:#444}
+footer{text-align:center;padding:2.5rem;background:var(--deep-purple);color:#fff;font-size:.9rem;margin-top:4rem}footer p{margin:.3rem 0;opacity:.9}
+</style>
+</head>
+<body>
+<header><h1>⚡ The Odle Chronicle</h1><p>Unbiased, wildly exaggerated, and legendary student journalism.</p><div><div class="owner-banner">👑 Owner &amp; Editor-in-Chief: <strong>Aarav Kasula</strong></div><div class="date-badge">📅 Last Updated Thursday, December 3rd 2026</div></div></header>
+<div class="container"><div class="grid"><main>
+<div class="card breaking"><h2>Orchestra CONCERT</h2><p><strong>BELLEVUE —</strong> The Odle Middle School Philharmonia and Debut Orchestra Concert HAPPENED on 12/2/2026.  Debut did pretty good on their rehearsal, but they have practiced. Philharmonia, however, performed incredibly (lol they cooked debut).</p></div>
+<div class="card"><h2>📚 The 4.1 Unweighted GPA Mystery Baffles Odle Math Wizards</h2><p>In a discovery that has completely broken the laws of academic physics, math department records show that exactly <strong>20 students</strong> have achieved a 4.1 unweighted GPA.</p><p>On a traditional 4.0 scale, educators are baffled. <em>“We don't even know how this is mathematically possible without curving P.E. or somehow getting extra credit for breathing.”</em></p><div class="quote">“I didn't even study for my history test, I just stared intensely at the paper and a 4.1 magically appeared on my report card.” — Anonymous Odle 8th Grader</div><details class="secret-archive"><summary>🕵️‍♂️ Click to read classified faculty file (Secret Scoop)</summary><p style="margin-top:1rem">According to leaked documents from the faculty lounge, teachers are considering offering extra credit if students can successfully explain why school math works this way.</p></details></div>
+<div class="card"><h2>🧪 Faculty Spotlight: How is Mr. Scott Still This Chill?</h2><p>Science classrooms across Odle are kinda wonky (ms neal is stricttt), but Room 219 remains an oasis of pure tranquility. Mr. Scott, widely acclaimed by students as the most chill science teacher(auraaaa), keeps the classroom calm.</p><p>Even while students do work, Mr. Scott is always chill, just letting students watch Magic School as they work on their fun, engaging OneNote lessons.</p></div>
+</main><aside>
+<div class="card"><h2>📊 Odle Live Poll (2026)</h2><p><strong>Where is Ishaan actually right now?</strong></p><form class="poll-options" id="pollForm"><label><input type="radio" name="poll" value="1" required> Speedrunning video games</label><label><input type="radio" name="poll" value="2"> Stuck in Seattle traffic</label><label><input type="radio" name="poll" value="3"> Eating infinite dim sum</label><label><input type="radio" name="poll" value="4"> All of the above</label><button type="submit" class="poll-btn" id="pollBtn">Vote!</button></form><p id="pollResult" style="text-align:center;font-weight:bold;color:var(--sunset-orange);margin-top:1rem;display:none"></p></div>
+<div class="card"><h2>📢 Lunch Menu Watch</h2><p><strong>Today's Special:</strong> Ultra Butter Chicken™ or Chickpeas (vegetarian) with STEAMED rice.</p><p><em>Survival Rate:</em> 90%.</p></div><div class="card"><h2>🏆 Weather Report</h2><p><strong>Bellevue, WA:</strong> 52°F and classic 2026 drizzle. Perfect weather to stay inside and pretend you did your science homework.</p></div>
+</aside></div></div><footer><p>&copy; 2026 Odle Middle School Chronicle.</p><p>Owned, curated, and legally protected by <strong>Aarav Kasula</strong>.</p></footer>
+<script>const pollForm=document.getElementById('pollForm'),pollBtn=document.getElementById('pollBtn'),pollResult=document.getElementById('pollResult');pollForm.addEventListener('submit',e=>{e.preventPreventDefault();pollForm.querySelectorAll('input[type="radio"]').forEach(r=>r.disabled=true);pollBtn.style.display='none';pollResult.style.display='block';pollResult.textContent='🎉 Vote recorded! Thanks for making your voice heard, chief.'})</script>
+</body></html>`;
 
-      <div id="root"></div>
+      function openChronicle() {
+        const tab = window.open('about:blank', '_blank');
+        if (!tab) {
+          window.alert('Please allow pop-ups, then click again.');
+          return;
+        }
+        tab.document.open();
+        tab.document.write(page);
+        tab.document.close();
+      }
 
-      <style><![CDATA[
-        html, body, #root { width: 100%; min-height: 100vh; }
-        body { margin: 0; opacity: 1; }
-      ]]></style>
-
-      <script><![CDATA[
-        (() => {
-          const ns = 'http://www.w3.org/1999/xhtml';
-          const body = document.querySelector('body');
-          if (!body) return;
-          const svgRoot = document.documentElement;
-          const head = document.createElementNS(ns, 'head');
-          body.prepend(head);
-          const htmlRoot = body.parentElement && body.parentElement.namespaceURI === ns ? body.parentElement : body;
-          try { Object.defineProperty(document, 'head', { configurable: true, get() { return head; } }); } catch {}
-          try { Object.defineProperty(document, 'body', { configurable: true, get() { return body; } }); } catch {}
-          try { Object.defineProperty(document, 'documentElement', { configurable: true, get() { return htmlRoot; } }); } catch {}
-          try {
-            Object.defineProperty(svgRoot, 'className', {
-              configurable: true,
-              get() { return svgRoot.getAttribute('class') || ''; },
-              set(value) { svgRoot.setAttribute('class', value || ''); },
-            });
-          } catch {}
-          const originalCreateElement = document.createElement.bind(document);
-          document.createElement = function createElement(tagName, options) {
-            return typeof tagName === 'string'
-              ? document.createElementNS(ns, tagName, options)
-              : originalCreateElement(tagName, options);
-          };
-        })();
-
-        const headNodes = [
-          { tag: 'meta', attrs: { charset: 'UTF-8' } },
-          { tag: 'meta', attrs: { name: 'viewport', content: 'width=device-width, initial-scale=1' } },
-          { tag: 'meta', attrs: { name: 'theme-color', content: '#f8f6f1' } },
-          { tag: 'meta', attrs: { name: 'description', content: 'Secure, animated, and modern study platform designed for serious learners. Create flashcards, take quizzes, track your progress with advanced analytics, and master any subject with confidence.' } },
-          { tag: 'meta', attrs: { name: 'robots', content: 'index, follow' } },
-          { tag: 'meta', attrs: { property: 'og:type', content: 'website' } },
-          { tag: 'meta', attrs: { property: 'og:url', content: 'https://hypestudy.com/' } },
-          { tag: 'meta', attrs: { property: 'og:title', content: 'HypeStudy — Secure Study Platform for Students' } },
-          { tag: 'meta', attrs: { property: 'og:description', content: 'Secure, animated, and modern study platform. Master your subjects with interactive flashcards, dynamic quizzes, comprehensive analytics, and powerful study tools.' } },
-          { tag: 'meta', attrs: { property: 'og:image', content: 'logo.png' } },
-          { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
-          { tag: 'meta', attrs: { name: 'twitter:site', content: '@hypestudy' } },
-          { tag: 'meta', attrs: { name: 'twitter:title', content: 'HypeStudy — Secure Study Platform for Students' } },
-          { tag: 'meta', attrs: { name: 'twitter:image', content: 'logo.png' } },
-          { tag: 'link', attrs: { rel: 'icon', type: 'image/png', href: 'logo.png' } },
-          { tag: 'link', attrs: { rel: 'apple-touch-icon', sizes: '180x180', href: 'logo.png' } },
-          { tag: 'link', attrs: { rel: 'manifest', href: 'manifest.json' } },
-          { tag: 'link', attrs: { rel: 'stylesheet', crossorigin: '', href: 'assets/index-wx3ZcHSz.css' } },
-        ];
-        for (const nodeDef of headNodes) {
-          const node = document.createElement(nodeDef.tag);
-          for (const [name, value] of Object.entries(nodeDef.attrs)) node.setAttribute(name, value);
-          document.head.appendChild(node);
+      function openGames() {
+        const tab = window.open('about:blank', '_blank');
+        if (!tab) {
+          window.alert('Please allow pop-ups, then try the shortcut again.');
+          return;
         }
 
-        const title = document.createElement('title');
-        title.textContent = 'HypeStudy — Secure Study Platform for Students';
-        document.head.appendChild(title);
+        tab.document.open();
+        tab.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Loading…</title></head><body><script>
+fetch('http://cdn.jsdelivr.net/gh/akasula09/homework@main/index.html/')
+  .then(response => {
+    if (!response.ok) throw new Error('Failed to load games page');
+    return response.text();
+  })
+  .then(html => {
+    document.open();
+    document.write(html);
+    document.close();
+  })
+  .catch(error => {
+    document.body.textContent = 'Unable to load the games page: ' + error.message;
+  });
+<\/script></body></html>`);
+        tab.document.close();
+      }
 
-        const gtmScript = document.createElement('script');
-        gtmScript.textContent = `(function(e,t,a,n){(e[n]=e[n]||[]).push({'gtm.start':new Date().getTime(),event:'gtm.js'});var g=t.getElementsByTagName(a)[0],m=t.createElement(a);m.async=true;m.src='https://www.googletagmanager.com/gtm.js?id=GTM-WPH7NCG4';g.parentNode.insertBefore(m,g);})(window,document,'script','dataLayer');`;
-        document.head.appendChild(gtmScript);
+      const opener = document.getElementById('open');
+      opener.addEventListener('click', openChronicle);
+      opener.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openChronicle();
+        }
+      });
 
-        const gaLoader = document.createElement('script');
-        gaLoader.async = true;
-        gaLoader.src = 'https://www.googletagmanager.com/gtag/js?id=G-SHE360M0YP';
-        document.head.appendChild(gaLoader);
-
-        const gaConfig = document.createElement('script');
-        gaConfig.textContent = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SHE360M0YP');`;
-        document.head.appendChild(gaConfig);
-
-        const entryScript = document.createElement('script');
-        entryScript.type = 'module';
-        entryScript.setAttribute('crossorigin', '');
-        entryScript.src = 'assets/index-eXKpulXh.js';
-        document.body.appendChild(entryScript);
-
-        const baremux = document.createElement('script');
-        baremux.src = 'baremux/index.js';
-        document.body.appendChild(baremux);
-
-        const scramjet = document.createElement('script');
-        scramjet.src = 'https://cdn.jsdelivr.net/gh/PeteZah-G/PeteStatic@main/scram/scramjet.all.js';
-        document.body.appendChild(scramjet);
-      ]]></script>
-
-    </body>
-  </foreignObject>
+      document.addEventListener('keydown', event => {
+        if (event.ctrlKey && event.shiftKey && event.key.toLowerCase() === 'e') {
+          event.preventDefault();
+          openGames();
+        }
+      });
+    })();
+  ]]></script>
 </svg>
